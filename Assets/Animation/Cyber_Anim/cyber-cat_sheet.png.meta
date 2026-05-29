@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 8041535ab10fcd242970d989e418ee2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3359537254114933329
+    second: cyber-cat_sheet_0
+  - first:
+      213: 1954293860524765206
+    second: cyber-cat_sheet_1
+  - first:
+      213: 6814810835436365393
+    second: cyber-cat_sheet_2
+  - first:
+      213: -8065518965039657043
+    second: cyber-cat_sheet_3
+  - first:
+      213: 3503254148575982280
+    second: cyber-cat_sheet_4
+  - first:
+      213: 2526515073511306463
+    second: cyber-cat_sheet_5
+  - first:
+      213: -1486805976386667586
+    second: cyber-cat_sheet_6
+  - first:
+      213: 6574239246757389055
+    second: cyber-cat_sheet_7
+  - first:
+      213: 6802019490700316265
+    second: cyber-cat_sheet_8
+  - first:
+      213: -689997909195681519
+    second: cyber-cat_sheet_9
+  - first:
+      213: -5948314556303309772
+    second: cyber-cat_sheet_10
+  - first:
+      213: -2744791948744517018
+    second: cyber-cat_sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 130
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cyber-cat_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 989
+        width: 192
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5c9cebaa68061d0800000000000000
+      internalID: -3359537254114933329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 989
+        width: 182
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6103e4f69eb0f1b10800000000000000
+      internalID: 1954293860524765206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 989
+        width: 182
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156eaa13952139e50800000000000000
+      internalID: 6814810835436365393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 669
+        width: 202
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf82a7fb35811090800000000000000
+      internalID: -8065518965039657043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 669
+        width: 202
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2f8cb461f0e9030800000000000000
+      internalID: 3503254148575982280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 669
+        width: 202
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4bf44c21cff0320800000000000000
+      internalID: 2526515073511306463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 349
+        width: 192
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb7b8787ddcd5be0800000000000000
+      internalID: -1486805976386667586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 349
+        width: 172
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2e76b53c36c3b50800000000000000
+      internalID: 6574239246757389055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 349
+        width: 172
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ec97a20b0a56e50800000000000000
+      internalID: 6802019490700316265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 29
+        width: 202
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11111aeae82ac66f0800000000000000
+      internalID: -689997909195681519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 29
+        width: 192
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43481433d67537da0800000000000000
+      internalID: -5948314556303309772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyber-cat_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 29
+        width: 192
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a1bb0e34a88e9d0800000000000000
+      internalID: -2744791948744517018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cyber-cat_sheet_0: -3359537254114933329
+      cyber-cat_sheet_1: 1954293860524765206
+      cyber-cat_sheet_10: -5948314556303309772
+      cyber-cat_sheet_11: -2744791948744517018
+      cyber-cat_sheet_2: 6814810835436365393
+      cyber-cat_sheet_3: -8065518965039657043
+      cyber-cat_sheet_4: 3503254148575982280
+      cyber-cat_sheet_5: 2526515073511306463
+      cyber-cat_sheet_6: -1486805976386667586
+      cyber-cat_sheet_7: 6574239246757389055
+      cyber-cat_sheet_8: 6802019490700316265
+      cyber-cat_sheet_9: -689997909195681519
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

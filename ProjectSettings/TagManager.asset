@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Item
+  - Enemy
+  - Bullet
+  - Ground
+  - Walkinfront
+  - Collision
+  - Walkbehind
+  - Decor
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 3127120087
+    locked: 0
+  - name: Walkinfront
+    uniqueID: 2185733567
+    locked: 0
+  - name: Collision
+    uniqueID: 1969468211
+    locked: 0
+  - name: Player
+    uniqueID: 2208555943
+    locked: 0
+  - name: Enemy
+    uniqueID: 3207235647
+    locked: 0
+  - name: Walkbehind
+    uniqueID: 1460992573
+    locked: 0
+  - name: Bullet
+    uniqueID: 1295328407
+    locked: 0
+  - name: Decor
+    uniqueID: 1855367525
+    locked: 0
+  m_RenderingLayers:
+  - Default
